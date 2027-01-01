@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#30231F">
+  <title>QUEEN LOVÉ — Beauty, Your Way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">Complimentary delivery on orders over ₦50,000 <span>Shop now</span></div>
+  <header class="site-header">
+    <button class="icon-btn menu-toggle" aria-label="Open menu" data-action="menu"><span></span><span></span><span></span></button>
+    <a class="brand" href="#home" aria-label="QUEEN LOVÉ home">
+      <span class="brand-name">QUEEN LOVÉ</span>
+      <span class="brand-tag">BEAUTY, YOUR WAY</span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop All</a>
+      <a href="#category/Lips">Lips</a>
+      <a href="#category/Makeup">Makeup</a>
+      <a href="#category/Skincare">Skincare</a>
+      <a href="#category/Fragrance">Fragrance</a>
+      <a href="#category/Body Care">Body Care</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" aria-label="Search" data-action="search"></button>
+      <a class="icon-btn account-icon" href="#account" aria-label="Account"></a>
+      <a class="icon-btn heart-icon" href="#wishlist" aria-label="Wishlist"><b id="wishlist-count">0</b></a>
+      <a class="icon-btn bag-icon" href="#cart" aria-label="Shopping bag"><b id="cart-count">0</b></a>
+    </div>
+  </header>
+
+  <div class="search-panel" id="search-panel">
+    <form id="search-form">
+      <input id="search-input" type="search" placeholder="Search beauty, brands and categories" aria-label="Search">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="brand footer-logo"><span class="brand-name">QUEEN LOVÉ</span><span class="brand-tag">BEAUTY, YOUR WAY</span></div>
+        <p>Beauty made for every version of you.</p>
+      </div>
+      <div><h3>Shop</h3><a href="#shop">Shop All</a><a href="#category/Lips">Lips</a><a href="#category/Makeup">Makeup</a><a href="#category/Skincare">Skincare</a></div>
+      <div><h3>Help</h3><a href="#contact">Contact Us</a><a href="#faq">FAQ</a><a href="#delivery">Delivery</a><a href="#returns">Returns & Refunds</a></div>
+      <div><h3>About</h3><a href="#about">Our Story</a><a href="#track">Track Your Order</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a></div>
+      <div class="newsletter"><h3>Join the lové list</h3><p>News, beauty secrets and exclusive offers.</p><form id="newsletter-form"><input type="email" placeholder="Email address" required><button type="submit">Join</button></form></div>
+    </div>
+    <div class="footer-bottom"><span>© 2027 QUEEN LOVÉ</span><span>Instagram &nbsp; TikTok &nbsp; Pinterest</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

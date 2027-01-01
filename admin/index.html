@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUEEN LOVÉ — Admin Panel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <aside class="admin-sidebar" id="sidebar">
+    <div class="admin-brand"><strong>QUEEN LOVÉ</strong><span>Admin Panel</span></div>
+    <nav>
+      <button class="nav-item active" data-module="dashboard"><i>⌂</i> Dashboard</button>
+      <button class="nav-item" data-module="products"><i>◫</i> Products</button>
+      <button class="nav-item" data-module="categories"><i>▦</i> Categories</button>
+      <button class="nav-item" data-module="brands"><i>◇</i> Brands</button>
+      <button class="nav-item" data-module="inventory"><i>▤</i> Inventory</button>
+      <button class="nav-item" data-module="orders"><i>□</i> Orders</button>
+      <button class="nav-item" data-module="customers"><i>♙</i> Customers</button>
+      <button class="nav-item" data-module="promotions"><i>%</i> Promotions</button>
+      <button class="nav-item" data-module="reports"><i>⌁</i> Reports</button>
+      <button class="nav-item" data-module="settings"><i>⚙</i> Settings</button>
+    </nav>
+    <a class="store-link" href="../index.html">← View storefront</a>
+  </aside>
+  <div class="admin-shell">
+    <header class="admin-topbar"><button class="admin-menu" id="admin-menu" aria-label="Toggle menu">☰</button><div class="search"><span>⌕</span><input id="global-search" placeholder="Search anything"></div><div class="top-actions"><button title="Notifications">♢</button><div class="avatar">QL</div><div><strong>Administrator</strong><small>Store manager</small></div></div></header>
+    <main id="admin-main"></main>
+  </div>
+  <div class="modal-backdrop" id="modal-backdrop"><div class="modal" id="modal"></div></div>
+  <div class="admin-toast" id="admin-toast"></div>
+  <script type="module" src="../js/admin.js"></script>
+</body>
+</html>
